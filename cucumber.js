@@ -12,13 +12,13 @@ const common = `
   `;
 
 const getWorldParams = () => {
-  const params = {
-    foo: 'bar',
-  };
+	const params = {
+		foo: 'bar',
+	};
 
-  return `--world-parameters ${JSON.stringify({ params })}`;
+	return `--world-parameters ${JSON.stringify({ params })}`;
 };
 
 module.exports = {
-  default: `${common} ${getWorldParams()}`,
+	default: `${common} ${getWorldParams()}`,
 };
